@@ -1,5 +1,5 @@
-buf.build/gen/go/connectrpc/eliza/connectrpc/go/v2 v2.0.2-20230913231627-233fca715f49.1 h1:HsDyzi7OhfR86iZVvDbV1bcbpT4ZbqfTYpZIsyd+fpw=
-buf.build/gen/go/connectrpc/eliza/connectrpc/go/v2 v2.0.2-20230913231627-233fca715f49.1/go.mod h1:O0VUr8lkwzIRTTri//1V2jzn5bg0XhbrwcdgIxzFyHs=
+buf.build/gen/go/connectrpc/eliza/connectrpc/go/v2 v2.2.0-20230913231627-233fca715f49.1 h1:TXytjbCpJ4zpxh3DAPflbDeC6dgUJGZH5joc5a8BHtE=
+buf.build/gen/go/connectrpc/eliza/connectrpc/go/v2 v2.2.0-20230913231627-233fca715f49.1/go.mod h1:DU3zZyWpkza8ODPSKOFTl1/HY/kFCAqtg88WPjBW+PY=
 buf.build/gen/go/connectrpc/eliza/protocolbuffers/go v1.36.12-20230913231627-233fca715f49.2 h1:sfYzB+DvOUMwFuLAso7WCWDOOY7CajsLCgm5QV4Uerw=
 buf.build/gen/go/connectrpc/eliza/protocolbuffers/go v1.36.12-20230913231627-233fca715f49.2/go.mod h1:Q3bb88X5AB67NBfOK/BfNEaOUssVwuzKdcnU9FhreZE=
 charm.land/bubbles/v2 v2.2.2 h1:lXTAX9eRzW4t92r+pG4qTzkV1vU6rIO6TaIoETFf7v4=
